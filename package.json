@@ -31,7 +31,7 @@
     "@solana/web3.js": "^1.95.8",
     "@supabase/auth-helpers-nextjs": "^0.10.0",
     "@supabase/supabase-js": "^2.45.7",
-    "ai": "^6.0.90",
+    "ai": "^6.0.277",
     "axios": "^1.16.0",
     "bs58": "^6.0.0",
     "clsx": "^2.1.1",
